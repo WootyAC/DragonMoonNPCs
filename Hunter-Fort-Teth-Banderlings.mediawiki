@@ -1,0 +1,4 @@
+== Flagged == 
+Hunter tells you, "Hail Adventurer, these damn Banderlings are running rampant!"
+Hunter tells you, "Please Adventurer, help me cull their numbers, destroy 250 Teth Banderlings and return to me to be rewarded."
+
